@@ -1,6 +1,0 @@
-{
-  "name": "LedgerFlow — Collection Report Management System",
-  "description": "Centralized cash and cheque collection entry, automatic credit days calculation, collector-wise analytics, and Excel/PDF reporting.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
